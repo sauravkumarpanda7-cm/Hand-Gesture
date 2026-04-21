@@ -64,7 +64,7 @@ for i in range(len(keys)):
     for j, key in enumerate(keys[i]):
 
         if key == "SPACE":
-            buttonList.append(Button([150, 100*i + 150], key, [400, 85]))
+            buttonList.append(Button([150, 200*i + 150], key, [400, 85]))
 
         elif key == "DEL":
             buttonList.append(Button([600, 100*i + 150], key, [200, 85]))
